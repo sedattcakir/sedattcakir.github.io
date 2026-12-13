@@ -224,6 +224,10 @@ h1, h2, h3 { font-family: var(--display); line-height: 1.08; margin: 0; letter-s
 .store-btn-ghost { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1.5px var(--line); }
 .store-btn-ghost:hover { box-shadow: inset 0 0 0 1.5px var(--ink); }
 
+.project-visual-photo { padding: 0; }
+.pv-photo { width: 100%; height: 100%; object-fit: cover; position: absolute; inset: 0; transition: transform .6s; }
+.project:hover .pv-photo { transform: scale(1.04); }
+.pv-badge { position: absolute; left: 20px; bottom: 20px; width: 72px; height: 72px; border-radius: 18px; box-shadow: 0 14px 30px -10px rgba(0,0,0,.7); }
 .pv-browser {
   width: 78%; border-radius: 12px; overflow: hidden; background: #fff; position: relative; top: 28px;
   box-shadow: 0 30px 60px -20px rgba(0,0,0,.6); transition: transform .4s;
