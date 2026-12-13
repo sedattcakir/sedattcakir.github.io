@@ -3,60 +3,349 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>KELİMECE</title>
-<meta name="description" content="KELİMECE: Türkçe kelime tahmin oyunu. Android ve iOS.">
-<style>
-  :root {
-    --bg: #f8fafc;
-    --surface: #ffffff;
-    --text: #0f172a;
-    --muted: #64748b;
-    --line: #e2e8f0;
-    --brand: #c93838;
-    color-scheme: light dark;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #0f172a;
-      --surface: #1e293b;
-      --text: #e2e8f0;
-      --muted: #94a3b8;
-      --line: #334155;
-      --brand: #ff8080;
-    }
-  }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0; min-height: 100vh; display: grid; place-items: center;
-    background: var(--bg); color: var(--text);
-    font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-    padding: 16px;
-  }
-  main {
-    width: 100%; max-width: 480px; text-align: center;
-    background: var(--surface); border: 1px solid var(--line); border-radius: 20px;
-    padding: 40px 24px;
-  }
-  h1 { margin: 0; font-size: 40px; font-weight: 800; letter-spacing: 2px; color: var(--brand); }
-  .tagline { margin: 4px 0 28px; color: var(--muted); }
-  ul { list-style: none; padding: 0; margin: 0; }
-  li { border-top: 1px solid var(--line); }
-  li:last-child { border-bottom: 1px solid var(--line); }
-  a { display: block; padding: 14px 0; color: var(--text); text-decoration: none; font-weight: 600; }
-  a:hover { color: var(--brand); }
-  footer { margin-top: 24px; font-size: 13px; color: var(--muted); }
-</style>
+<title>Sedat Enes Çakır · Mobil ve Web Uygulama Geliştirici</title>
+<meta name="description" content="Flutter, React Native ve Node.js ile mobil uygulama, web sitesi ve yönetim paneli geliştiriyorum. Projelerimi inceleyin, projeniz için teklif alın.">
+<meta property="og:title" content="Sedat Enes Çakır · Mobil ve Web Uygulama Geliştirici">
+<meta property="og:description" content="Fikrinizi mağazada yayınlanan bir uygulamaya dönüştürüyorum. Projelerimi inceleyin, teklif alın.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#f4f1ea">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a href="#" class="brand" aria-label="Ana sayfa"><span class="brand-mark">SE</span><span>Sedat Enes Çakır</span></a>
+    <nav class="nav-links" aria-label="Bölümler">
+      <a href="#hizmetler">Hizmetler</a>
+      <a href="#projeler">Projeler</a>
+      <a href="#surec">Süreç</a>
+      <a href="#sss">SSS</a>
+    </nav>
+    <a href="#teklif" class="btn btn-small">Teklif al</a>
+  </div>
+</header>
+
 <main>
-  <h1>KELİMECE</h1>
-  <p class="tagline">Türkçe kelime tahmin oyunu · Android ve iOS</p>
-  <ul>
-    <li><a href="gizlilik/">Gizlilik Politikası</a></li>
-    <li><a href="gizlilik/#en">Privacy Policy</a></li>
-    <li><a href="mailto:sedatenessc@gmail.com">İletişim / Contact</a></li>
-  </ul>
-  <footer>© 2026 Sedat Enes Çakır</footer>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow"><span class="dot"></span> Yeni projeler için müsaitim</p>
+      <h1>Fikrinizi <em>mağazada</em> yayınlanan bir uygulamaya dönüştürüyorum.</h1>
+      <p class="lead">Ben Sedat Enes. Mobil uygulama, web sitesi, yönetim paneli ve bunları besleyen sunucu tarafını tek elden geliştiriyorum: tasarımdan Google Play ve App Store yayınına kadar.</p>
+      <div class="hero-cta">
+        <a href="#teklif" class="btn">Projeniz için teklif alın <span aria-hidden="true">→</span></a>
+        <a href="#projeler" class="btn btn-ghost">Projelerimi görün</a>
+      </div>
+      <ul class="hero-facts">
+        <li><strong>6+</strong><span>tamamlanan ürün ve proje</span></li>
+        <li><strong>Android · iOS · Web</strong><span>tek kod tabanından</span></li>
+        <li><strong>Uçtan uca</strong><span>tasarım, API, yayın</span></li>
+      </ul>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="phone">
+        <img src="assets/img/sporyap-ekran.webp" alt="">
+      </div>
+      <div class="chip chip-a"><img src="assets/img/kelimece.webp" alt="">Kelimece</div>
+      <div class="chip chip-b"><img src="assets/img/kurvio.webp" alt="">Kurvio</div>
+      <div class="chip chip-c"><span class="pulse"></span>Flutter · React Native</div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Flutter</span><span>React Native</span><span>Expo</span><span>Node.js</span><span>Fastify</span><span>PostgreSQL</span><span>Supabase</span><span>Firebase</span><span>PHP</span><span>Docker</span><span>Google Cloud Run</span><span>Blender</span>
+    <span>Flutter</span><span>React Native</span><span>Expo</span><span>Node.js</span><span>Fastify</span><span>PostgreSQL</span><span>Supabase</span><span>Firebase</span><span>PHP</span><span>Docker</span><span>Google Cloud Run</span><span>Blender</span>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section id="hizmetler" class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">01 — Hizmetler</p>
+      <h2>Neler yapabilirim?</h2>
+      <p class="section-lead">İhtiyacınız tek bir tanıtım sitesi de olabilir, kullanıcı hesabı, ödeme ve yönetim paneli olan büyük bir uygulama da.</p>
+    </div>
+    <div class="services">
+      <article class="service">
+        <div class="service-ico">📱</div>
+        <h3>Mobil uygulama</h3>
+        <p>Flutter veya React Native ile Android ve iOS için tek kod tabanından uygulama. Bildirim, uygulama içi satın alma, reklam ve mağaza yayını dahil.</p>
+        <ul><li>Google Play &amp; App Store yayını</li><li>Abonelik ve uygulama içi satın alma</li><li>Push bildirimleri</li></ul>
+      </article>
+      <article class="service">
+        <div class="service-ico">🖥️</div>
+        <h3>Web sitesi &amp; panel</h3>
+        <p>İşletmeniz için hızlı, mobil uyumlu kurumsal site; içeriği kendiniz güncelleyebileceğiniz bir yönetim paneliyle.</p>
+        <ul><li>Kurumsal site ve tanıtım sayfası</li><li>İçerik / ürün yönetim paneli</li><li>SEO ve Google kayıtları</li></ul>
+      </article>
+      <article class="service">
+        <div class="service-ico">⚙️</div>
+        <h3>Sunucu &amp; API</h3>
+        <p>Uygulamanızın arkasındaki veritabanı, kullanıcı girişi ve iş kuralları. Güvenli, ölçeklenebilir ve sunucu derdi az kurulumlar.</p>
+        <ul><li>Node.js, PostgreSQL, Supabase</li><li>Giriş, yetki, ödeme doğrulama</li><li>Cloud Run, Docker, yedekleme</li></ul>
+      </article>
+      <article class="service">
+        <div class="service-ico">🎬</div>
+        <h3>Animasyon &amp; içerik</h3>
+        <p>Sosyal medya ve YouTube Shorts için kodla üretilen, seslendirmeli bilgi animasyonları ve tanıtım videoları.</p>
+        <ul><li>Dikey (9:16) kısa videolar</li><li>3B sahne ve harita animasyonu</li><li>Seslendirme ve altyazı</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projeler" class="section section-alt">
+  <div class="wrap">
+    <div class="section-head section-head-row">
+      <div>
+        <p class="kicker">02 — Projeler</p>
+        <h2>Geliştirdiğim işler</h2>
+      </div>
+      <div class="filters" role="group" aria-label="Projeleri filtrele">
+        <button class="filter is-active" data-filter="all">Tümü</button>
+        <button class="filter" data-filter="mobil">Mobil</button>
+        <button class="filter" data-filter="web">Web</button>
+        <button class="filter" data-filter="backend">Sunucu</button>
+        <button class="filter" data-filter="icerik">İçerik</button>
+      </div>
+    </div>
+
+    <div class="projects">
+
+      <article class="project project-wide" data-tags="mobil backend web">
+        <div class="project-visual" style="--c1:#0e7a4d;--c2:#0b3d2e">
+          <img class="pv-logo" src="assets/img/sporyap.webp" alt="SporYap logosu">
+          <img class="pv-shot" src="assets/img/sporyap-ekran.webp" alt="SporYap giriş ekranı">
+        </div>
+        <div class="project-body">
+          <p class="project-meta">Mobil + Web · Android, iOS, Web</p>
+          <h3>SporYap</h3>
+          <p>Halı saha, basketbol ve voleybol için buluşma platformu. Maç kurup katılma, tesis rezervasyonu, takımlar ve sohbet. Tesis kameralarından canlı yayın alıp maçı otomatik olarak kaydeden kendi video altyapısıyla.</p>
+          <ul class="tags"><li>Flutter</li><li>Supabase</li><li>PostgreSQL</li><li>Edge Functions</li><li>ffmpeg</li><li>Google Maps</li></ul>
+          <a class="project-link" href="https://sporyap.web.app" target="_blank" rel="noopener">sporyap.web.app <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+
+      <article class="project" data-tags="mobil backend">
+        <div class="project-visual" style="--c1:#2c3566;--c2:#171c3b">
+          <img class="pv-logo pv-logo-lg" src="assets/img/kelimece.webp" alt="Kelimece logosu">
+        </div>
+        <div class="project-body">
+          <p class="project-meta">Mobil oyun · Android, iOS</p>
+          <h3>Kelimece</h3>
+          <p>Türkçe kelime tahmin oyunu. Günlük bulmacalar, sıralamalar, bildirimler ve uygulama içi satın alma. Oyunun içeriği ayrı bir web yönetim panelinden yönetiliyor.</p>
+          <ul class="tags"><li>Flutter</li><li>Fastify</li><li>PostgreSQL</li><li>Cloud Run</li><li>AdMob</li></ul>
+          <a class="project-link" href="kelimece/">Uygulama sayfası <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <article class="project" data-tags="mobil backend">
+        <div class="project-visual" style="--c1:#f3efe6;--c2:#e2d8c3">
+          <img class="pv-logo pv-logo-lg" src="assets/img/kurvio.webp" alt="Kurvio logosu">
+        </div>
+        <div class="project-body">
+          <p class="project-meta">Finans uygulaması · Android, iOS, tablet</p>
+          <h3>Kurvio</h3>
+          <p>Döviz, altın ve portföy takibi. Gram, çeyrek, Ata, Reşat ve bilezik hesaplayan Altın Merkezi, ısı haritası, portföy ve "ya şöyle olsaydı" senaryoları.</p>
+          <ul class="tags"><li>React Native</li><li>Expo</li><li>Supabase</li><li>Abonelik</li></ul>
+        </div>
+      </article>
+
+      <article class="project" data-tags="mobil backend web">
+        <div class="project-visual" style="--c1:#1d6b57;--c2:#123f35">
+          <img class="pv-shot pv-shot-center" src="assets/img/notera-ekran.webp" alt="Notera ders notu ekranı">
+        </div>
+        <div class="project-body">
+          <p class="project-meta">Eğitim platformu · Mobil + yönetim paneli</p>
+          <h3>Notera</h3>
+          <p>Üniversite öğrencileri için ders notları ve akıllı çalışma platformu. Mobil uygulama, yönetim paneli, API ve arka plan işçilerinden oluşan, testleri ve yedekleme akışı hazır bir yapı.</p>
+          <ul class="tags"><li>TypeScript</li><li>Expo</li><li>Node.js</li><li>PostgreSQL</li><li>Redis</li><li>Docker</li></ul>
+        </div>
+      </article>
+
+      <article class="project" data-tags="web">
+        <div class="project-visual" style="--c1:#fff7f2;--c2:#f6dfd2">
+          <img class="pv-logo pv-logo-wide" src="assets/img/esensoy.webp" alt="Esensoy Çiğköfte logosu">
+        </div>
+        <div class="project-body">
+          <p class="project-meta">Kurumsal web sitesi · Müşteri projesi</p>
+          <h3>Esensoy Çiğköfte</h3>
+          <p>1983'ten beri hizmet veren işletme için kurumsal site. Şube bilgileri, menü, iletişim ve işletmenin slider ile içerikleri kendisi güncellediği yönetim paneli.</p>
+          <ul class="tags"><li>PHP</li><li>SQLite</li><li>Yönetim paneli</li><li>SEO</li></ul>
+        </div>
+      </article>
+
+      <article class="project project-wide project-wide-rev" data-tags="icerik">
+        <div class="project-visual project-visual-anim" style="--c1:#1b2a3a;--c2:#0d1620">
+          <img class="pv-cover" src="assets/img/anim-akdeniz.webp" alt="Akdeniz Kurusaydı? video kapağı">
+          <img class="pv-cover" src="assets/img/anim-buzul.webp" alt="Buzlar Erirse? video kapağı">
+        </div>
+        <div class="project-body">
+          <p class="project-meta">Video içerik · YouTube Shorts</p>
+          <h3>"Ya olsaydı?" animasyonları</h3>
+          <p>Akdeniz kurusaydı, buzullar erirse, Kapadokya patlasaydı... Bilim ve tarih sorularını anlatan, seslendirmeli dikey animasyon serisi. Sahneler kodla ve Blender ile üretiliyor.</p>
+          <ul class="tags"><li>Blender</li><li>JavaScript</li><li>Seslendirme</li><li>9:16</li></ul>
+        </div>
+      </article>
+
+    </div>
+    <p class="projects-more">Daha fazlası için <a href="https://github.com/sedattcakir" target="_blank" rel="noopener">GitHub profilime ↗</a> göz atabilirsiniz.</p>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="surec" class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">03 — Süreç</p>
+      <h2>Nasıl çalışıyoruz?</h2>
+      <p class="section-lead">Her adımda ne yapıldığını görürsünüz. Sürpriz fatura, kaybolan geliştirici yok.</p>
+    </div>
+    <ol class="steps">
+      <li><span class="step-n">1</span><h3>Tanışma</h3><p>Fikrinizi, hedef kitlenizi ve bütçenizi konuşuruz. Ücretsiz, bağlayıcı değil.</p></li>
+      <li><span class="step-n">2</span><h3>Teklif &amp; plan</h3><p>Ekranlar, özellikler, süre ve fiyat yazılı olarak netleşir. Onayınızla başlarız.</p></li>
+      <li><span class="step-n">3</span><h3>Geliştirme</h3><p>Haftalık ara sürümleri telefonunuzda deneyip yorum yaparsınız.</p></li>
+      <li><span class="step-n">4</span><h3>Yayın &amp; destek</h3><p>Mağaza ve sunucu yayınını ben yaparım; yayından sonra da destek sürer.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- QUOTE FORM -->
+<section id="teklif" class="section section-dark">
+  <div class="wrap quote-grid">
+    <div class="quote-intro">
+      <p class="kicker">04 — Teklif</p>
+      <h2>Projenizi anlatın, size özel teklif hazırlayayım.</h2>
+      <p>Formu doldurun; en geç 1 iş günü içinde dönüş yapıp kapsamı ve fiyatı birlikte netleştirelim.</p>
+      <ul class="contact-list">
+        <li><span>E-posta</span><a href="mailto:sedatenessc@gmail.com">sedatenessc@gmail.com</a></li>
+        <li><span>GitHub</span><a href="https://github.com/sedattcakir" target="_blank" rel="noopener">github.com/sedattcakir</a></li>
+      </ul>
+    </div>
+
+    <form class="quote-form" id="quoteForm" novalidate>
+      <fieldset>
+        <legend>Ne yaptırmak istiyorsunuz?</legend>
+        <div class="choices">
+          <label><input type="checkbox" name="tur" value="Mobil uygulama"><span>Mobil uygulama</span></label>
+          <label><input type="checkbox" name="tur" value="Web sitesi"><span>Web sitesi</span></label>
+          <label><input type="checkbox" name="tur" value="Yönetim paneli"><span>Yönetim paneli</span></label>
+          <label><input type="checkbox" name="tur" value="Sunucu / API"><span>Sunucu / API</span></label>
+          <label><input type="checkbox" name="tur" value="Animasyon / video"><span>Animasyon / video</span></label>
+          <label><input type="checkbox" name="tur" value="Mevcut projeye destek"><span>Mevcut projeye destek</span></label>
+        </div>
+      </fieldset>
+
+      <div class="row">
+        <label class="field">
+          <span>Tahmini bütçe</span>
+          <select name="butce">
+            <option value="">Seçiniz</option>
+            <option>10.000 ₺ altı</option>
+            <option>10.000 – 30.000 ₺</option>
+            <option>30.000 – 75.000 ₺</option>
+            <option>75.000 ₺ üzeri</option>
+            <option>Henüz bilmiyorum</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>Ne zamana lazım?</span>
+          <select name="sure">
+            <option value="">Seçiniz</option>
+            <option>Acil (2 hafta içinde)</option>
+            <option>1 ay içinde</option>
+            <option>1–3 ay</option>
+            <option>Esnek</option>
+          </select>
+        </label>
+      </div>
+
+      <label class="field">
+        <span>Projenizden kısaca bahsedin <b>*</b></span>
+        <textarea name="aciklama" rows="5" required placeholder="Örn: Kuaför salonum için müşterilerin randevu alabileceği bir uygulama istiyorum..."></textarea>
+      </label>
+
+      <div class="row">
+        <label class="field">
+          <span>Adınız <b>*</b></span>
+          <input type="text" name="ad" required autocomplete="name">
+        </label>
+        <label class="field">
+          <span>E-posta veya telefon <b>*</b></span>
+          <input type="text" name="iletisim" required autocomplete="email">
+        </label>
+      </div>
+
+      <p class="form-error" id="formError" role="alert" hidden></p>
+      <button type="submit" class="btn btn-full">Teklif iste <span aria-hidden="true">→</span></button>
+      <p class="form-note">Gönder'e bastığınızda bilgiler e-posta uygulamanızda hazır bir mesaj olarak açılır.</p>
+    </form>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="sss" class="section">
+  <div class="wrap faq-wrap">
+    <div class="section-head">
+      <p class="kicker">05 — SSS</p>
+      <h2>Sık sorulanlar</h2>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>Bir mobil uygulama ne kadar sürede hazır olur?</summary>
+        <p>Kapsama göre değişir. Birkaç ekranlı basit bir uygulama 2–4 haftada, kullanıcı hesabı, ödeme ve yönetim paneli olan bir uygulama 2–3 ayda yayına çıkabilir. Kesin süreyi teklifte yazılı olarak veririm.</p>
+      </details>
+      <details>
+        <summary>Hem Android hem iOS için ayrı ücret mi ödüyorum?</summary>
+        <p>Hayır. Flutter ve React Native ile tek bir kod tabanından iki platform için de uygulama çıkıyor; bu da maliyeti ve süreyi ciddi oranda düşürüyor.</p>
+      </details>
+      <details>
+        <summary>Google Play ve App Store yayınını siz mi yapıyorsunuz?</summary>
+        <p>Evet. Mağaza metinleri, ekran görüntüleri, gizlilik politikası sayfası ve inceleme süreci dahil yayın işlemlerini ben yürütüyorum. Geliştirici hesapları sizin adınıza açılır, uygulama sizin olur.</p>
+      </details>
+      <details>
+        <summary>Kaynak kodu bana veriliyor mu?</summary>
+        <p>Evet. Proje tamamlandığında kaynak kod, sunucu erişimleri ve kurulum belgeleri size teslim edilir.</p>
+      </details>
+      <details>
+        <summary>Yayından sonra destek veriyor musunuz?</summary>
+        <p>Evet. Yayın sonrası hata düzeltmeleri teklif kapsamındadır; yeni özellikler ve düzenli bakım için aylık destek paketi de sunabilirim.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
 </main>
+
+<footer class="footer">
+  <div class="wrap footer-in">
+    <div>
+      <a href="#" class="brand"><span class="brand-mark">SE</span><span>Sedat Enes Çakır</span></a>
+      <p>Mobil ve web uygulama geliştirici</p>
+    </div>
+    <nav aria-label="Alt menü">
+      <a href="#projeler">Projeler</a>
+      <a href="#teklif">Teklif al</a>
+      <a href="kelimece/">Kelimece</a>
+      <a href="gizlilik/">Gizlilik</a>
+      <a href="https://github.com/sedattcakir" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+    <p class="copy">© <span id="year">2026</span> Sedat Enes Çakır</p>
+  </div>
+</footer>
+
+<script src="assets/main.js"></script>
 </body>
 </html>
