@@ -176,7 +176,7 @@ h1, h2, h3 { font-family: var(--display); line-height: 1.08; margin: 0; letter-s
 .project:hover { transform: translateY(-6px); box-shadow: 0 30px 60px -36px rgba(0,0,0,.45); }
 .project.is-hidden { display: none; }
 .project-wide { grid-column: 1 / -1; flex-direction: row; }
-.project-wide .project-visual { flex: 1.1; min-height: 380px; }
+.project-wide .project-visual { flex: 1.1; height: auto; min-height: 380px; }
 .project-wide .project-body { flex: 1; padding: 44px; align-self: center; }
 .project-wide h3 { font-size: 40px; }
 .project-wide-rev { flex-direction: row-reverse; }
@@ -272,6 +272,7 @@ h1, h2, h3 { font-family: var(--display); line-height: 1.08; margin: 0; letter-s
 .pv-browser-body b { margin-top: 6px; font-size: 11px; background: #d62e2e; padding: 6px 12px; border-radius: 999px; }
 .pv-browser-grid { margin-top: 12px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; width: 100%; }
 .pv-browser-grid span { font-size: 10px; font-weight: 700; text-align: center; padding: 8px 2px; border-radius: 6px; background: rgba(255,255,255,.12); }
+.pv-browser-tasks .pv-browser-grid { grid-template-columns: repeat(3, 1fr); }
 .projects-more { text-align: center; margin: 40px 0 0; color: var(--muted); }
 .projects-more a { color: var(--ink); font-weight: 700; }
 
